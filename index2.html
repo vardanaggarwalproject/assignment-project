@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Printing Service form</title>
+</head>
+<body>
+    <h1>Input Number of Pages</h1>
+    <form id="printingForm">
+        <label for="printing">Printing Service:</label>
+        <select name="printing" id="printing">
+            <option value="">Select Page Type</option>
+            <option value="5">Black & White(₹5/page)</option>
+            <option value="10">Color (₹10/page)</option>
+        </select>
+        <br>
+        <br>
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity"><br><br>
+
+        <input type="checkbox" id="urgent" name="urgent" value="₹50">
+        <label for="urgent">Urgent Delivery checkbox</label>
+        
+        <br>
+        <br>
+        <button type="button" id="calculateButton">Calculate</button>
+    </form>
+
+    <!-- Pages, Print Type, Urgency Fee, Subtotal, Discount, Total -->
+
+    <div id="summary" style="margin-top: 20px;">
+        <h2>Order Summary</h2>
+        <p>Pages ->  <span id="displayPages"></span></p>
+        <p>Print Type -> <span id="displayPrintType"></span></p>
+        <p>Urgency Fee ->  <span id="displayUrgencyFee"></span></p>
+        <p>Subtotal ->  <span id="displaySubtotal"></span></p>
+        <p>Discount ->  <span id="displayDiscount"></span></p>
+        <p>Total -> <span id="displayTotal"></span></p>
+    </div>
+    <script src="./script2.js">
+    </script>
+</body>
+</html>
